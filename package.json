@@ -1,0 +1,19 @@
+{
+  "name": "backend-deploy",
+  "version": "1.0.0",
+  "description": "backend deploy project with chai or code",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "backend",
+    "deploy"
+  ],
+  "author": "kevul soni",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1"
+  }
+}
